@@ -1,0 +1,25 @@
+{
+  "found": true,
+  "schema_version": 2,
+  "sessions": {
+    "3": {
+      "personal_remaining": 0,
+      "personal_text": "개인 잔여 0매",
+      "session": "3회차",
+      "time": "13:30~15:00"
+    },
+    "4": {
+      "personal_remaining": 0,
+      "personal_text": "개인 잔여 0매",
+      "session": "4회차",
+      "time": "15:00~16:30"
+    },
+    "5": {
+      "personal_remaining": 0,
+      "personal_text": "개인 잔여 0매",
+      "session": "5회차",
+      "time": "16:30~18:00"
+    }
+  },
+  "target_date": "2027-01-10"
+}
