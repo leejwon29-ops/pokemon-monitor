@@ -9,8 +9,8 @@
       "time": "13:30~15:00"
     },
     "4": {
-      "personal_remaining": 0,
-      "personal_text": "개인 잔여 0매",
+      "personal_remaining": 1,
+      "personal_text": "개인 잔여 1매",
       "session": "4회차",
       "time": "15:00~16:30"
     },
