@@ -3,8 +3,8 @@
   "schema_version": 2,
   "sessions": {
     "3": {
-      "personal_remaining": 0,
-      "personal_text": "개인 잔여 0매",
+      "personal_remaining": 3,
+      "personal_text": "개인 잔여 3매",
       "session": "3회차",
       "time": "13:30~15:00"
     },
